@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-hanzi {
+    font-family: var(--font-hanzi), "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
